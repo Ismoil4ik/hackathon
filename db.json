@@ -1,0 +1,22 @@
+{
+  "Users": [
+    {
+      "id": "u1",
+      "usertype": "user",
+      "name": "Ismoil Gafurov",
+      "email": "example@gmail.com",
+      "password": "$2b$10$hashedPasswordHere",
+      "phone": "+998901234567",
+      "telegram": "@gafurmmmm"
+    },
+    {
+      "id": "0f88",
+      "name": "Ismoil Gafurov",
+      "email": "zenarasidov7@gmail.com",
+      "password": "s",
+      "usertype": "user",
+      "phone": "+998901112233",
+      "telegram": "@zenara"
+    }
+  ]
+}
